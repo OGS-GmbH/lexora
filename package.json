@@ -22,6 +22,11 @@
       "name": "Simon Kovtyk",
       "email": "simon@kovtyk.com",
       "url": "https://simonkov.dev"
+    },
+    {
+      "name": "Ian Wenneckers",
+      "email": "iwenneck@gmail.com",
+      "url": "https://github.com/ian-wenneckers"
     }
   ],
   "type": "module",
